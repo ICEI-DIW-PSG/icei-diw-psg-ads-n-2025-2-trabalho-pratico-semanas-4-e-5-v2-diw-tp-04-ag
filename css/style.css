@@ -1,17 +1,10 @@
 body {
-    background-color: rgb(234, 188, 239);}
-  
-
-
-
-body {
- 
   margin: 0;
-  padding: 0;              
+  padding: 0;
   font-family: Arial, sans-serif;
   background-color: rgb(234, 188, 239);
   color: #fff;
-  line-height: 1.5;          
+  line-height: 1.5;
 }
 
 h1, h2, h3 {
@@ -22,8 +15,6 @@ h1, h2, h3 {
 p {
   margin-bottom: 10px;
 }
-
-
 
 
 header.topo {
@@ -64,7 +55,7 @@ header.topo .botoes button:hover {
   max-width: 120px;
   background-color: #d575af;
   padding: 5px;
-  border-radius:8px;
+  border-radius: 8px;
   font-size: 10px;
   line-height: 1.0;
 }
@@ -78,49 +69,53 @@ section.fotos {
 }
 
 
-
 .conteudo {
   display: flex;
   gap: 20px;
-  justify-content: flex-start; 
-  align-items: flex-start;     
+  justify-content: flex-start;
+  align-items: flex-start;
   margin: 0 20px 40px 20px;
 }
+
+
 @media (max-width: 768px) {
-  .conteudo 
-    flex-direction: column; 
-    align-items: center;
-}
-section.fotos {
+  .conteudo {
     flex-direction: column;
     align-items: center;
-    
+  }
+
+  section.fotos {
+    flex-direction: column;
+    align-items: center;
   }
 
   header.topo {
     flex-direction: column;
     text-align: center;
   }
+}
+
 
 .biografia {
-
-    display: inline-block;
+  display: inline-block;
   padding: 20px;
-  background-color: #562746; 
+  background-color: #562746;
   border-radius: 10px;
-  height: auto; 
+  height: auto;
 }
+
+
 .redes-sociais {
   display: flex;
   gap: 10px;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   margin-top: 10px;
 }
 
 .redes-sociais a {
   text-decoration: none;
   color: white;
-  background-color: #770b48; 
+  background-color: #770b48;
   padding: 5px 10px;
   border-radius: 5px;
   font-size: 12px;
@@ -130,7 +125,8 @@ section.fotos {
 .redes-sociais a:hover {
   background-color: #3d0a29;
 }
-/* Álbuns */
+
+
 .albuns {
   flex: 1;
   padding: 20px;
