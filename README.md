@@ -10,18 +10,17 @@ No trabalho dessa semana vamos evoluir o projeto para que a home-page funcione b
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Maria Fernanda Gomes Pereira 
+- Matricula:00902082
+- Proposta de projeto escolhida: Site de um Artista
+- Breve descrição sobre seu projeto: Home page 
 
 ## Print da versão responsiva com CSS puro [DESKTOP]
 
-<<  COLOQUE A IMAGEM AQUI >>
+![desktop](<imagens/css puro.png>)
 
 ## Print da versão responsiva com CSS puro [MOBILE] (*)
-
-<<  COLOQUE A IMAGEM AQUI >>
+![mobile](imagens/boot.png)
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
