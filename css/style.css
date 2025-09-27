@@ -85,7 +85,20 @@ section.fotos {
   align-items: flex-start;     
   margin: 0 20px 40px 20px;
 }
+@media (max-width: 768px) {
+  .conteudo 
+    flex-direction: column; 
+    align-items: center;
+}
+section.fotos {
+    flex-direction: column;
+    align-items: center;
+  }
 
+  header.topo {
+    flex-direction: column;
+    text-align: center;
+  }
 
 .biografia {
 
